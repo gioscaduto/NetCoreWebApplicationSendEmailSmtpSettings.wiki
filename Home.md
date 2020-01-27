@@ -1,0 +1,1 @@
+Send Email And Get The SMTP Settings From File In ASP.NET Core Web Application: https://www.c-sharpcorner.com/blogs/send-email-and-get-the-smtp-settings-from-file-in-asp-net-core-web-application
